@@ -1,0 +1,1179 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>에들린메디월필라테스(YMW) | 선정릉역 · 삼성동 필라테스 · 강남 월요가</title>
+<meta name="description" content="선정릉역 2번 출구 도보 2분, 삼성동 필라테스 · 강남 월요가 전문 에들린메디월필라테스(YMW · Why Move Wellness). 테라피월 그룹레슨, 재활집중반, 1:1 체형 분석 맞춤 수업, 지도자과정 운영.">
+<meta name="keywords" content="에들린, 에들린메디월필라테스, YMW, 선정릉역 필라테스, 삼성동 필라테스, 강남 월요가, 테라피월, 재활필라테스">
+<meta property="og:type" content="website">
+<meta property="og:title" content="에들린메디월필라테스(YMW) | 선정릉역 · 삼성동 필라테스 · 강남 월요가">
+<meta property="og:description" content="몸을 바르게 움직이는 연습, YMW(Why Move Wellness) · 에들린메디월필라테스. 테라피월 그룹레슨, 재활집중반, 1:1 맞춤 수업.">
+<style>
+  :root {
+    --bg: #FBF8F3;
+    --surface: #F3ECE1;
+    --surface-card: #FFFFFF;
+    --ink: #1F1D1A;
+    --muted: #6C655D;
+    --line: rgba(31, 29, 26, 0.10);
+    --accent: #8C4A3B;
+    --accent-soft: rgba(140, 74, 59, 0.10);
+    --badge-bg: #2B2824;
+    --badge-ink: #FBF8F3;
+    --shadow: 0 8px 28px rgba(31, 29, 26, 0.06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #171513;
+      --surface: #221E1B;
+      --surface-card: #2A2521;
+      --ink: #F5EFE6;
+      --muted: #B6ADA3;
+      --line: rgba(245, 239, 230, 0.11);
+      --accent: #D28372;
+      --accent-soft: rgba(210, 131, 114, 0.14);
+      --badge-bg: #F5EFE6;
+      --badge-ink: #171513;
+      --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+    }
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Pretendard", -apple-system, BlinkMacSystemFont, sans-serif;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    padding-bottom: calc(48px + env(safe-area-inset-bottom));
+  }
+  a { color: inherit; text-decoration: none; }
+  img { display: block; max-width: 100%; }
+
+  .wrap {
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+
+  /* Header */
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 30;
+    background: color-mix(in srgb, var(--bg) 88%, transparent);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--line);
+  }
+  .nav-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    height: 60px;
+  }
+  .brand-mark {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+  }
+  .brand-word {
+    font-family: "Bodoni Moda", "Hahmlet", serif;
+    font-size: 19px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    line-height: 1;
+  }
+  .brand-sub {
+    font-size: 11px;
+    color: var(--muted);
+    letter-spacing: 0.02em;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .nav-links {
+    display: flex;
+    gap: 16px;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--muted);
+    flex-shrink: 0;
+  }
+  .nav-links a:hover { color: var(--ink); }
+
+  /* Hero */
+  .hero {
+    padding: 36px 0 32px;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    align-items: center;
+  }
+  @media (min-width: 760px) {
+    .hero {
+      padding: 56px 0 48px;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 40px;
+    }
+  }
+  .eyebrow {
+    display: inline-block;
+    font-family: "Bodoni Moda", serif;
+    font-size: 12px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 12px;
+    font-weight: 600;
+  }
+  .hero h1 {
+    font-family: "Hahmlet", serif;
+    font-size: clamp(28px, 4.5vw, 42px);
+    font-weight: 600;
+    line-height: 1.32;
+    letter-spacing: -0.02em;
+    margin-bottom: 14px;
+  }
+  .hero-desc {
+    color: var(--muted);
+    font-size: 15px;
+    margin-bottom: 22px;
+    max-width: 480px;
+  }
+  .cta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 13px 20px;
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: transform 0.15s ease, opacity 0.15s ease;
+    cursor: pointer;
+    border: none;
+  }
+  .btn:active { transform: scale(0.98); }
+  .btn-primary {
+    background: var(--accent);
+    color: #fff;
+  }
+  .btn-ghost {
+    background: var(--surface);
+    color: var(--ink);
+    border: 1px solid var(--line);
+  }
+  .hero-media {
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    aspect-ratio: 1 / 1;
+    background: var(--surface);
+  }
+  .hero-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .hero-caption {
+    position: absolute;
+    left: 14px;
+    bottom: 14px;
+    background: rgba(20, 18, 16, 0.72);
+    color: #FBF8F3;
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-size: 12px;
+    backdrop-filter: blur(6px);
+  }
+
+  /* Quick info strip */
+  .strip {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 12px;
+    margin: 12px 0 44px;
+  }
+  .strip-item {
+    background: var(--surface);
+    padding: 16px 18px;
+    border-radius: 14px;
+    border: 1px solid var(--line);
+  }
+  .strip-label {
+    font-size: 11px;
+    color: var(--muted);
+    margin-bottom: 4px;
+    letter-spacing: 0.03em;
+  }
+  .strip-val {
+    font-size: 14px;
+    font-weight: 600;
+  }
+
+  /* Sections */
+  section { padding: 36px 0; border-top: 1px solid var(--line); }
+  .sec-head { margin-bottom: 22px; }
+  .sec-kicker {
+    font-family: "Bodoni Moda", serif;
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    color: var(--accent);
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+  .sec-title {
+    font-family: "Hahmlet", serif;
+    font-size: 24px;
+    font-weight: 600;
+  }
+
+  /* Story */
+  .story-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    align-items: center;
+  }
+  @media (min-width: 760px) {
+    .story-grid { grid-template-columns: 0.9fr 1.1fr; gap: 32px; }
+  }
+  .story-photo {
+    border-radius: 18px;
+    overflow: hidden;
+    aspect-ratio: 3 / 2;
+    box-shadow: var(--shadow);
+  }
+  .snap-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin-top: 22px;
+  }
+  .snap-card {
+    border-radius: 14px;
+    overflow: hidden;
+    aspect-ratio: 3 / 2;
+    box-shadow: var(--shadow);
+  }
+  .snap-card img { width: 100%; height: 100%; object-fit: cover; }
+
+  /* Before & After gallery */
+  .ba-strip {
+    display: flex;
+    gap: 14px;
+    overflow-x: auto;
+    padding-bottom: 8px;
+    -webkit-overflow-scrolling: touch;
+    scroll-snap-type: x mandatory;
+  }
+  .ba-item {
+    flex: 0 0 260px;
+    scroll-snap-align: start;
+    background: var(--surface-card);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+  }
+  .ba-item img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+  }
+  .ba-cap {
+    padding: 12px 14px;
+    font-size: 13px;
+    font-weight: 600;
+  }
+  .ba-sub {
+    font-size: 11.5px;
+    color: var(--muted);
+    font-weight: 400;
+    margin-top: 2px;
+  }
+  .story-photo img { width: 100%; height: 100%; object-fit: cover; }
+  .quote {
+    font-family: "Hahmlet", serif;
+    font-size: 19px;
+    line-height: 1.55;
+    padding-left: 16px;
+    border-left: 2px solid var(--accent);
+    margin-bottom: 18px;
+  }
+  .pillars {
+    display: grid;
+    gap: 10px;
+  }
+  .pillar {
+    background: var(--surface-card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 14px 16px;
+  }
+  .pillar strong { display: block; font-size: 14px; margin-bottom: 2px; }
+  .pillar span { font-size: 13px; color: var(--muted); }
+
+  /* Partners */
+  .partner-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(268px, 1fr));
+    gap: 14px;
+  }
+  .partner {
+    background: var(--surface-card);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: var(--shadow);
+    display: flex;
+    gap: 15px;
+    align-items: flex-start;
+  }
+  .partner-seal {
+    flex: 0 0 auto;
+    width: 52px;
+    height: 52px;
+    border-radius: 14px;
+    background: var(--accent-soft);
+    border: 1px solid var(--line);
+    color: var(--accent);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Hahmlet", serif;
+    font-size: 21px;
+    font-weight: 600;
+    line-height: 1;
+  }
+  .partner-body { min-width: 0; }
+  .partner-name {
+    font-family: "Hahmlet", serif;
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.35;
+  }
+  .partner-latin {
+    font-family: "Bodoni Moda", serif;
+    font-size: 10px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-top: 1px;
+  }
+  .partner-tag {
+    display: inline-block;
+    margin-top: 9px;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    border: 1px solid var(--line);
+  }
+  .partner-desc {
+    font-size: 12.5px;
+    color: var(--muted);
+    margin-top: 9px;
+  }
+  .partner-note {
+    margin-top: 14px;
+    font-size: 12.5px;
+    color: var(--muted);
+  }
+  .partner-cta {
+    margin-top: 16px;
+    padding: 18px 20px;
+    border-radius: 16px;
+    background: var(--accent-soft);
+    border: 1px dashed color-mix(in srgb, var(--accent) 40%, transparent);
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+  .partner-cta p {
+    font-size: 12.5px;
+    line-height: 1.6;
+    color: var(--ink);
+  }
+  .partner-cta .btn { width: 100%; }
+
+  /* Reviews */
+  .review-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(272px, 1fr));
+    gap: 14px;
+  }
+  .review {
+    background: var(--surface-card);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: var(--shadow);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .review-theme {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    color: var(--accent);
+  }
+  .review-body {
+    font-family: "Hahmlet", serif;
+    font-size: 14.5px;
+    line-height: 1.78;
+    color: var(--ink);
+    flex: 1;
+  }
+  .review-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    border-top: 1px dashed var(--line);
+    padding-top: 12px;
+    font-size: 11.5px;
+    color: var(--muted);
+  }
+  .review-stars {
+    color: var(--accent);
+    font-weight: 600;
+    flex-shrink: 0;
+  }
+  .review-cta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 18px;
+  }
+
+  /* Filter tabs */
+  .tabs {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    padding-bottom: 6px;
+    margin-bottom: 18px;
+    -webkit-overflow-scrolling: touch;
+  }
+  .tab-btn {
+    flex-shrink: 0;
+    padding: 8px 14px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    color: var(--muted);
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+  }
+  .tab-btn.active {
+    background: var(--badge-bg);
+    color: var(--badge-ink);
+    border-color: transparent;
+  }
+
+  /* Program cards */
+  .prog-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 14px;
+  }
+  .card {
+    background: var(--surface-card);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: var(--shadow);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 14px;
+  }
+  .card.hidden { display: none; }
+  .tag {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    margin-bottom: 8px;
+  }
+  .card h3 {
+    font-family: "Hahmlet", serif;
+    font-size: 18px;
+    margin-bottom: 6px;
+  }
+  .card p { font-size: 13.5px; color: var(--muted); }
+  .price-list {
+    border-top: 1px dashed var(--line);
+    padding-top: 12px;
+    font-size: 13px;
+    display: grid;
+    gap: 4px;
+  }
+  .price-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .price-row span:last-child { font-weight: 600; }
+
+  /* Card hint & actions */
+  .card .who {
+    margin-top: 10px;
+    padding-left: 10px;
+    border-left: 2px solid var(--accent);
+    font-size: 12.5px;
+    line-height: 1.55;
+  }
+  .card .who strong {
+    color: var(--ink);
+    font-weight: 600;
+  }
+  .card .note {
+    margin-top: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--accent);
+  }
+  .card-cta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 14px;
+  }
+  .card-cta .btn {
+    flex: 1 1 132px;
+    padding: 12px 14px;
+    font-size: 13.5px;
+  }
+
+  /* First visit guide */
+  .first-visit {
+    background: var(--surface-card);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 20px 22px;
+    box-shadow: var(--shadow);
+    margin-bottom: 14px;
+  }
+  .fv-head {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 14px;
+  }
+  .fv-head .sec-title { font-size: 20px; }
+  .fv-steps {
+    list-style: none;
+    display: grid;
+    gap: 14px;
+  }
+  .fv-steps li {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+  }
+  .fv-num {
+    flex: 0 0 auto;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: var(--accent-soft);
+    border: 1px solid var(--line);
+    color: var(--accent);
+    font-family: "Bodoni Moda", serif;
+    font-size: 13px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+  }
+  .fv-steps strong {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 2px;
+  }
+  .fv-steps p {
+    font-size: 13px;
+    color: var(--muted);
+  }
+
+  /* Timetable */
+  .day-pills {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 16px;
+    flex-wrap: wrap;
+  }
+  .day-pill {
+    padding: 7px 14px;
+    border-radius: 10px;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    color: var(--muted);
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .day-pill.active {
+    background: var(--accent);
+    color: #fff;
+    border-color: transparent;
+  }
+  .sched-box {
+    background: var(--surface-card);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 16px 18px;
+    display: grid;
+    gap: 10px;
+  }
+  .sched-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--line);
+  }
+  .sched-row:last-child { border-bottom: none; padding-bottom: 0; }
+  .sched-time {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--accent);
+    min-width: 58px;
+  }
+  .sched-name { font-size: 14px; font-weight: 600; flex: 1; }
+  .sched-meta { font-size: 12px; color: var(--muted); text-align: right; }
+
+  /* Location */
+  .loc-box {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 22px;
+    display: grid;
+    gap: 14px;
+  }
+  .link-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 4px;
+  }
+
+  footer {
+    margin-top: 28px;
+    padding-top: 20px;
+    border-top: 1px solid var(--line);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  .edit-link {
+    padding: 8px 14px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    color: var(--ink);
+    font-weight: 600;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav-inner">
+    <div class="brand-mark">
+      <div>
+        <div class="brand-word">YMW</div>
+        <div class="brand-sub">WHY MOVE WELLNESS · 에들린메디월필라테스</div>
+      </div>
+    </div>
+    <nav class="nav-links">
+      <a href="#story">철학</a>
+      <a href="#programs">수업</a>
+      <a href="#timetable">시간표</a>
+      <a href="#visit">위치</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero" style="border-top:none;">
+    <div>
+      <span class="eyebrow">WHY MOVE WELLNESS · SEOUL GANGNAM</span>
+      <h1>WHY 이렇게 움직이는지,<br>몸이 먼저 이해하는 시간</h1>
+      <p class="hero-desc">
+        선정릉역 2번 출구 도보 2분.<br>
+        테라피월(메디월)을 기반으로 바른 정렬과 재활, 강사 교육까지 깊이 있게 지도하는 에들린메디월필라테스입니다.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://m.place.naver.com/place/1683227200/booking">네이버 예약하기</a>
+        <a class="btn btn-ghost" href="https://www.instagram.com/edlyn_mediwall">인스타그램 보기</a>
+      </div>
+    </div>
+    <div class="hero-media">
+      <img src="therapy-wall.jpg" alt="에들린메디월필라테스 테라피월 스트랩 수련">
+      <div class="hero-caption">테라피월 · 바른 움직임 스튜디오</div>
+    </div>
+  </section>
+
+  <div class="strip">
+    <div class="strip-item">
+      <div class="strip-label">LOCATION</div>
+      <div class="strip-val">선정릉역 2번 출구 도보 2분</div>
+    </div>
+    <div class="strip-item">
+      <div class="strip-label">HOURS</div>
+      <div class="strip-val">월·화·목·금·토 07:00 – 22:00</div>
+    </div>
+    <div class="strip-item">
+      <div class="strip-label">TRIAL</div>
+      <div class="strip-val">1회 체험 44,000원 (알림·단골 34,000원)</div>
+    </div>
+  </div>
+
+  <section id="story">
+    <div class="sec-head">
+      <div class="sec-kicker">PHILOSOPHY</div>
+      <h2 class="sec-title">움직임의 ‘WHY’를 가르치는 스튜디오</h2>
+    </div>
+    <div class="story-grid">
+      <div class="story-photo">
+        <img src="teaching.jpg" alt="에들린 원장 테라피월 핸즈온 지도">
+      </div>
+      <div>
+        <blockquote class="quote">
+          “홍보 마케팅은 아직 서툴러도,<br>수업과 강의에 담는 마음만큼은 늘 진심입니다.”
+        </blockquote>
+        <div class="pillars">
+          <div class="pillar">
+            <strong>17년 현장 지도 & 방송·공공기관 경력</strong>
+            <span>2024·2025 K-WIA 최우수 교육관장상 2년 연속 수상 · tvN 〈70억의 선택〉 메디월 지도자 출연 · 서울시 ‘2023 서울 웰니스 위크’ 요가 플래시몹 리드 · 대학 운동처방·재활 강의 및 한국은행 정기 출강</span>
+          </div>
+          <div class="pillar">
+            <strong>테라피월(메디월) 기반의 안전한 정렬</strong>
+            <span>벽과 스트랩의 지지를 활용해 무리한 꺾임 없이 관절과 척추가 바르게 열리도록 돕습니다.</span>
+          </div>
+          <div class="pillar">
+            <strong>소수정예 · 회원부터 강사 수련까지</strong>
+            <span>초보자, 시니어, 통증 재활 회원부터 강사 집중수련반·지도자과정까지 단계별로 연결됩니다.</span>
+          </div>
+          <div class="pillar">
+            <strong>언론 보도 · 공식 기사</strong>
+            <span>제민정 원장의 현장 철학과 수상·외부 활동 보도입니다.</span>
+            <div style="margin-top:10px; display:flex; flex-wrap:wrap; gap:8px;">
+              <a class="btn btn-ghost" href="https://www.therapynews.co.kr/news/articleView.html?idxno=5167" target="_blank" rel="noopener noreferrer" style="padding:8px 12px; font-size:12px;">생활치유신문 인터뷰 →</a>
+              <a class="btn btn-ghost" href="https://mpa1.co.kr/%ea%b0%95%eb%82%a8-%ec%82%bc%ec%84%b1%eb%8f%99-%ec%97%90%eb%93%a4%eb%a6%b0%eb%a9%94%eb%94%94%ec%9b%94%ed%95%84%eb%9d%bc%ed%85%8c%ec%8a%a4-k-wia-2025-%ec%b5%9c%ec%9a%b0%ec%88%98-%ea%b5%90/" target="_blank" rel="noopener noreferrer" style="padding:8px 12px; font-size:12px;">최우수 교육관장상 기사 →</a>
+              <a class="btn btn-ghost" href="https://www.therapynews.co.kr/news/articleView.html?idxno=3722" target="_blank" rel="noopener noreferrer" style="padding:8px 12px; font-size:12px;">정기검정 최우수 배출 →</a>
+              <a class="btn btn-ghost" href="https://www.sto.or.kr/press/%EA%B8%80%EB%A1%9C%EB%B2%8C2%ED%8C%80-2023-%EC%84%9C%EC%9A%B8-%EC%9B%B0%EB%8B%88%EC%8A%A4-%EC%9C%84%ED%81%AC-4%EB%A7%8C6%EC%B2%9C%EB%AA%85-%EC%B0%B8%EA%B0%80%ED%95%9C-%EA%B0%80%EC%9A%B4%EB%8D%B0-%EC%84%B1%ED%99%A9%EB%A6%AC-%EC%A2%85%EB%A3%8C_/14042" target="_blank" rel="noopener noreferrer" style="padding:8px 12px; font-size:12px;">서울 웰니스 위크 보도자료 →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="snap-grid">
+      <div class="snap-card">
+        <img src="lecture.jpg" alt="테라피월 움직임 원리 강의">
+      </div>
+      <div class="snap-card">
+        <img src="workshop.jpg" alt="테라피월 지도자 워크숍">
+      </div>
+    </div>
+    <div class="snap-grid" style="margin-top:12px;">
+      <div class="snap-card">
+        <img src="seoul-wellness.jpg" alt="2023 서울 웰니스 위크 요가 플래시몹 리드">
+      </div>
+      <div class="snap-card">
+        <img src="seoul-wellness-2.jpg" alt="2023 서울 웰니스 위크 무대 수련">
+      </div>
+    </div>
+  </section>
+
+  <section id="partners">
+    <div class="sec-head">
+      <div class="sec-kicker">PARTNERS</div>
+      <h2 class="sec-title">함께하는 기업 · 임직원 복지 제휴</h2>
+      <p style="font-size:13px; color:var(--muted); margin-top:6px;">기업 임직원이 센터에서 테라피월 수업을 들을 수 있도록 제휴하고 있습니다.</p>
+    </div>
+    <div class="partner-grid">
+      <article class="partner">
+        <div class="partner-seal">한</div>
+        <div class="partner-body">
+          <div class="partner-name">한국은행</div>
+          <div class="partner-latin">The Bank of Korea</div>
+          <span class="partner-tag">정기 출강 · 임직원 센터 이용</span>
+          <p class="partner-desc">임직원 대상 정기 출강을 진행하고, 임직원이 센터에서 테라피월 수업을 들을 수 있도록 함께하고 있습니다.</p>
+        </div>
+      </article>
+      <article class="partner">
+        <div class="partner-seal">신</div>
+        <div class="partner-body">
+          <div class="partner-name">신세계인터내셔널</div>
+          <div class="partner-latin">Shinsegae International</div>
+          <span class="partner-tag">임직원 센터 이용</span>
+          <p class="partner-desc">임직원이 센터의 테라피월 그룹·개인 수업을 이용할 수 있도록 함께하고 있습니다.</p>
+        </div>
+      </article>
+    </div>
+    <p class="partner-note">임직원 이용 방법과 수업 안내는 센터로 문의하셔도 됩니다.</p>
+    <div class="partner-cta">
+      <p>출강·임직원 복지 제휴를 원하시는 기업·기관은 아래 폼으로 편하게 문의해 주세요.</p>
+      <a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLScFpWuYKTmz7i7SLXvEuQjcqnR2NUqy9AcVFANlwV8LhG6R2Q/viewform" target="_blank" rel="noopener noreferrer">기업 출강 · 임직원 제휴 문의하기</a>
+    </div>
+  </section>
+
+  <section id="results">
+    <div class="sec-head">
+      <div class="sec-kicker">BEFORE & AFTER</div>
+      <h2 class="sec-title">50분 수업, 정렬이 만드는 차이</h2>
+    </div>
+    <div class="ba-strip">
+      <div class="ba-item">
+        <img src="ba-neck.jpg" alt="거북목 경추 정렬 전후">
+        <div class="ba-cap">거북목 · 경추 정렬<div class="ba-sub">귀-어깨 중심선 회복</div></div>
+      </div>
+      <div class="ba-item">
+        <img src="ba-pelvis.jpg" alt="50분 그룹수업 전후 골반 하지 정렬">
+        <div class="ba-cap">50분 그룹수업 전·후<div class="ba-sub">골반·무릎 좌우 대칭</div></div>
+      </div>
+      <div class="ba-item">
+        <img src="ba-spine.jpg" alt="50분 수업 전후 흉추 요추 정렬">
+        <div class="ba-cap">50분 수업 전·후<div class="ba-sub">척추 중앙선·어깨 높이 개선</div></div>
+      </div>
+      <div class="ba-item">
+        <img src="ba-shoulder.jpg" alt="어깨 및 등 정렬 전후">
+        <div class="ba-cap">등 · 어깨 좌우 밸런스<div class="ba-sub">견갑대 안정화</div></div>
+      </div>
+      <div class="ba-item">
+        <img src="ba-downdog.jpg" alt="테라피월 스트랩 다운독 정렬">
+        <div class="ba-cap">테라피월 스트랩 정렬<div class="ba-sub">척추 견인·골반 회전 보정</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="programs">
+    <div class="sec-head">
+      <div class="sec-kicker">PROGRAMS & PRICING</div>
+      <h2 class="sec-title">수업 및 수강료 안내</h2>
+    </div>
+
+    <div class="tabs" id="progTabs">
+      <button class="tab-btn active" data-cat="all">전체</button>
+      <button class="tab-btn" data-cat="group">일반 그룹레슨</button>
+      <button class="tab-btn" data-cat="rehab">재활집중반</button>
+      <button class="tab-btn" data-cat="pro">강사 집중수련반</button>
+      <button class="tab-btn" data-cat="private">1:1 개인레슨</button>
+    </div>
+
+    <div class="prog-grid">
+      <article class="card" data-cat="group">
+        <div>
+          <span class="tag">GROUP · VAT 포함</span>
+          <h3>테라피월 일반 그룹레슨</h3>
+          <p>목·어깨, 힙힌지, 골반, 근력, 릴렉스, 시니어반까지 요일별 테마에 맞춰 50~60분 진행합니다.</p>
+          <p class="who"><strong>이런 분께 맞아요</strong> · 운동이 처음이거나, 굳은 어깨·골반을 무리 없이 펴고 싶은 분</p>
+        </div>
+        <div>
+          <div class="price-list">
+            <div class="price-row"><span>1회 체험권 (네이버 알림·당근 단골)</span><span>34,000원</span></div>
+            <div class="price-row"><span>1개월 8회 / 12회 / 무제한</span><span>25 · 29 · 33만원</span></div>
+            <div class="price-row"><span>3개월 24회 / 36회 / 무제한</span><span>69 · 79 · 89만원</span></div>
+          </div>
+          <a class="btn btn-primary" style="width:100%; margin-top:14px;" href="https://m.place.naver.com/place/1683227200/booking">1회 체험 · 네이버 예약하기</a>
+        </div>
+      </article>
+
+      <article class="card" data-cat="rehab">
+        <div>
+          <span class="tag">90MIN · VAT 별도</span>
+          <h3>재활집중반</h3>
+          <p>통증 케어와 체형 정렬을 90분 동안 밀도 있게 다루는 집중 반입니다. (사전 불참 연락 시 일반 그룹수업으로 보강 가능)</p>
+          <p class="who"><strong>이런 분께 맞아요</strong> · 병원 치료만으로는 답답하고, 통증·체형을 90분씩 꾸준히 다뤄야 하는 분</p>
+          <p class="note">1회 체험 없음 · 8회 등록부터 시작<br>화 13:30 잔여 2자리 · 월 20:30 마감</p>
+        </div>
+        <div>
+          <div class="price-list">
+            <div class="price-row"><span>주 1회 · 8회 과정</span><span>350,000원</span></div>
+            <div class="price-row"><span>부가세 포함가</span><span>385,000원</span></div>
+          </div>
+          <div class="card-cta">
+            <a class="btn btn-primary" href="https://pf.kakao.com/_gSGkxj/chat" target="_blank" rel="noopener noreferrer">카카오톡 상담하기</a>
+            <a class="btn btn-ghost" href="https://www.daangn.com/kr/local-profile/%EC%97%90%EB%93%A4%EB%A6%B0%EB%A9%94%EB%94%94%EC%9B%94%ED%95%84%EB%9D%BC%ED%85%8C%EC%8A%A4-4ur6dp29kt14/" target="_blank" rel="noopener noreferrer">당근 채팅</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="pro">
+        <div>
+          <span class="tag">2027.1.6(수) 개강 · 정원 6명</span>
+          <h3>안전한 후굴 집중수련반</h3>
+          <p>김희연 선생님과 함께 요추 부담 없이 흉추·어깨를 열어내는 90분 강사 수련반입니다. (매주 수 15:30 · 사전 불참 연락 시 일반 그룹수업 보강 가능)</p>
+          <p class="who"><strong>이런 분께 맞아요</strong> · 강사·지도자로 후굴을 안전하게 가르치고 싶은 분</p>
+        </div>
+        <div>
+          <div class="price-list">
+            <div class="price-row"><span>1달 4회 (VAT 별도)</span><span>150,000원</span></div>
+            <div class="price-row"><span>2달 8회 (VAT 별도)</span><span>250,000원</span></div>
+          </div>
+          <a class="btn btn-primary" style="width:100%; margin-top:14px;" href="https://docs.google.com/forms/d/e/1FAIpQLSfUcO33L7BEwqhZSgTS4K4aBio0HCENaZH9qblgglq5jc6b7Q/viewform">집중수련반 신청하기</a>
+        </div>
+      </article>
+
+      <article class="card" data-cat="private">
+        <div>
+          <span class="tag">1:1 PRIVATE · VAT 포함</span>
+          <h3>1:1 맞춤 개인레슨</h3>
+          <p>테라피월 전문 강사진의 1:1 체형 분석·맞춤 수업을 진행합니다. 정규 등록은 8회부터 가능하며, 지정 시간대(화·금 17:30) 고정 등록 시 15% 할인 혜택이 적용됩니다.</p>
+          <p class="who"><strong>이런 분께 맞아요</strong> · 내 몸 상태를 먼저 평가받고, 통증·체형에 맞춘 수업을 1:1로 받고 싶은 분</p>
+        </div>
+        <div>
+          <div class="price-list">
+            <div class="price-row"><span>1회 체험 레슨</span><span>110,000원</span></div>
+            <div class="price-row"><span>8회 (회당 110,000원 · 시작가)</span><span>880,000원</span></div>
+            <div class="price-row"><span>16회 (회당 99,000원)</span><span>1,584,000원</span></div>
+            <div class="price-row"><span>34회 (회당 88,000원)</span><span>2,992,000원</span></div>
+          </div>
+          <div class="card-cta">
+            <a class="btn btn-primary" href="https://m.place.naver.com/place/1683227200/booking">네이버 예약하기</a>
+            <a class="btn btn-ghost" href="https://pf.kakao.com/_gSGkxj/chat" target="_blank" rel="noopener noreferrer">카카오톡 상담</a>
+            <a class="btn btn-ghost" href="https://www.daangn.com/kr/local-profile/%EC%97%90%EB%93%A4%EB%A6%B0%EB%A9%94%EB%94%94%EC%9B%94%ED%95%84%EB%9D%BC%ED%85%8C%EC%8A%A4-4ur6dp29kt14/" target="_blank" rel="noopener noreferrer">당근 상담하기</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <div class="sec-head">
+      <div class="sec-kicker">REVIEWS</div>
+      <h2 class="sec-title">실제 회원이 남긴 후기</h2>
+      <p style="font-size:13px; color:var(--muted); margin-top:6px;">네이버 플레이스 방문자 리뷰와 구글 리뷰(5.0)에 남겨주신 글을 그대로 옮겼습니다.</p>
+    </div>
+
+    <div class="review-grid">
+      <article class="review">
+        <div class="review-theme">통증 · 재활</div>
+        <p class="review-body">목, 어깨, 허리, 팔, 다리 온몸이 통증이 심해서 정형외과, 한의원 번갈아 가면서 치료 받았는데 그때뿐이였어요. 여기서 월요가하고 나서 신기하게 통증이 하나도 없어요. 정말 신기해요. 감사해요♡♡</p>
+        <div class="review-meta"><span>네이버 방문자 리뷰 · 세실리7232 · 2026.07</span><span class="review-stars">★ 5.0</span></div>
+      </article>
+
+      <article class="review">
+        <div class="review-theme">테라피월 · 안전한 정렬</div>
+        <p class="review-body">다른 곳에서 운동할 때 허리가 많이 아팠었는데, 일반 기구 필라테스랑 다르게 벽이랑 스트랩을 이용해서 척추랑 골반 정렬을 잡아주니까 허리에 무리가 안 가서 좋아요. 수업 끝나고 나면 어깨랑 등이 한결 가벼워져서 바빠도 시간 내서 꼭 가게 됩니다!</p>
+        <div class="review-meta"><span>구글 리뷰 · JH · 2026.12</span><span class="review-stars">★ 5.0</span></div>
+      </article>
+
+      <article class="review">
+        <div class="review-theme">자세 교정 · 직장인</div>
+        <p class="review-body">평소 책상에 앉아 있는 시간이 길어서 말린 어깨가 고민이었습니다. 첫 상담부터 너무 친절하셨고, 선생님들께서 자세도 꼼꼼하게 신경 써서 봐주십니다. 두 달도 안 다녔는데 벌써 자세가 교정되는 것 같아 신기합니다! 추천드립니다!!!</p>
+        <div class="review-meta"><span>네이버 방문자 리뷰 · greenmushroom · 2026.07</span><span class="review-stars">★ 4.5</span></div>
+      </article>
+
+      <article class="review">
+        <div class="review-theme">WHY · 원리부터</div>
+        <p class="review-body">거북목이랑 어깨 결림 때문에 등록했는데 테라피월 수업 듣고 진짜 많이 편해졌어요. 그냥 동작만 따라 하는 게 아니라 내 몸이 왜 이렇게 굳었는지 원리부터 짚어주셔서 운동 효과가 훨씬 잘 남는 느낌이에요!</p>
+        <div class="review-meta"><span>구글 리뷰 · 김동하 · 2026.12</span><span class="review-stars">★ 5.0</span></div>
+      </article>
+
+      <article class="review">
+        <div class="review-theme">그룹수업 · 꼼꼼한 케어</div>
+        <p class="review-body">허리디스크가 있어서 재활운동 하기 너무 시원하고 단체수업이여도 꼼꼼하게 살펴주세요! 어깨통증도 시원하게 풀어주어서 개운합니다</p>
+        <div class="review-meta"><span>네이버 방문자 리뷰 · 1234567ㅋㅋㅋ · 2025.05</span><span class="review-stars">★ 5.0</span></div>
+      </article>
+
+      <article class="review">
+        <div class="review-theme">개인레슨 · 재등록</div>
+        <p class="review-body">개인레슨으로 두 번째 등록 완료했어요. … 운동을 제대로 배우고 있는 것 같아서 만족도가 높아요. 과한 운동이 없는데 티칭해주신 대로 잘 따라갔더니 목 아프던 게 없어지고 유연성까지 좋아졌어요. … 삶의 질이 상승했어요!</p>
+        <div class="review-meta"><span>네이버 방문자 리뷰 · 푸른하늘93 · 2026.07</span><span class="review-stars">★ 5.0</span></div>
+      </article>
+    </div>
+
+    <div class="review-cta">
+      <a class="btn btn-primary" href="https://m.place.naver.com/place/1683227200/review/visitor" target="_blank" rel="noopener noreferrer">네이버 리뷰 전체 보기</a>
+      <a class="btn btn-ghost" href="https://maps.google.com/?cid=6065313146579913816" target="_blank" rel="noopener noreferrer">구글 리뷰 보기</a>
+    </div>
+  </section>
+
+  <section id="timetable">
+    <div class="sec-head">
+      <div class="sec-kicker">TIMETABLE</div>
+      <h2 class="sec-title">주간 수업 시간표</h2>
+      <p style="font-size:13px; color:var(--muted); margin-top:6px;">그룹레슨 외 시간은 1:1 개인레슨으로 운영되며, 원하시는 시간대로 조율 가능합니다.</p>
+    </div>
+
+    <div class="day-pills" id="dayPills">
+      <button class="day-pill active" data-day="mon">월요일</button>
+      <button class="day-pill" data-day="tue">화요일</button>
+      <button class="day-pill" data-day="wed">수요일</button>
+      <button class="day-pill" data-day="thu">목요일</button>
+      <button class="day-pill" data-day="fri">금요일</button>
+      <button class="day-pill" data-day="sat">토요일</button>
+    </div>
+
+    <div class="sched-box" id="schedBox"></div>
+  </section>
+
+  <section id="visit">
+    <div class="sec-head">
+      <div class="sec-kicker">LOCATION & CONTACT</div>
+      <h2 class="sec-title">오시는 길 & 예약</h2>
+    </div>
+
+    <div class="first-visit">
+      <div class="fv-head">
+        <span class="sec-kicker" style="margin-bottom:0;">FIRST VISIT</span>
+        <h3 class="sec-title">처음 오시는 분 안내</h3>
+      </div>
+      <ol class="fv-steps">
+        <li>
+          <span class="fv-num">1</span>
+          <div>
+            <strong>예약 · 상담</strong>
+            <p>일반 그룹·1:1 체험은 네이버 예약으로, 재활반과 맞춤 상담은 카카오톡 채널·당근 채팅으로 문의해 주세요.</p>
+          </div>
+        </li>
+        <li>
+          <span class="fv-num">2</span>
+          <div>
+            <strong>방문 준비</strong>
+            <p>편한 운동복만 준비하시면 됩니다. 수업 10분 전 도착 · 100% 사전 예약제로 운영합니다.</p>
+          </div>
+        </li>
+        <li>
+          <span class="fv-num">3</span>
+          <div>
+            <strong>첫 수업</strong>
+            <p>수업 전 간단히 몸 상태를 확인한 뒤, 테라피월로 지금 몸에 맞는 움직임을 안내해 드립니다.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+
+    <div class="loc-box">
+      <div>
+        <strong style="font-size:16px; display:block; margin-bottom:4px;">YMW · 에들린메디월필라테스</strong>
+        <p style="font-size:14px; color:var(--muted);">
+          서울 강남구 선릉로112길 21 효진빌딩 2층 (선정릉역 2번 출구 도보 2분)<br>
+          운영시간: 월·화·목·금·토 07:00 – 22:00 (수·일 정기휴무 · 수 15:30 집중수련반 별도)<br>
+          100% 사전 예약제로 운영됩니다.
+        </p>
+      </div>
+      <div class="link-grid">
+        <a class="btn btn-primary" href="https://m.place.naver.com/place/1683227200/booking">네이버 예약</a>
+        <a class="btn btn-ghost" href="https://pf.kakao.com/_gSGkxj" target="_blank" rel="noopener noreferrer">카카오톡 채널</a>
+        <a class="btn btn-ghost" href="https://www.daangn.com/kr/local-profile/%EC%97%90%EB%93%A4%EB%A6%B0%EB%A9%94%EB%94%94%EC%9B%94%ED%95%84%EB%9D%BC%ED%85%8C%EC%8A%A4-4ur6dp29kt14/" target="_blank" rel="noopener noreferrer">당근 채팅 상담</a>
+        <a class="btn btn-ghost" href="https://maps.google.com/?cid=6065313146579913816">구글 지도 열기</a>
+        <a class="btn btn-ghost" href="https://www.instagram.com/edlyn_mediwall">인스타그램</a>
+        <a class="btn btn-ghost" href="https://m.blog.naver.com/edlynmediwall">네이버 블로그</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span>© YMW (Why Move Wellness) · 에들린메디월필라테스</span>
+    <span>서울 강남구 선릉로112길 21 효진빌딩 2층 · 100% 사전 예약제</span>
+  </footer>
+</main>
+
+<script>
+  // Program category filter
+  const progTabs = document.getElementById('progTabs');
+  const cards = document.querySelectorAll('#programs .card');
+  progTabs.addEventListener('click', (e) => {
+    const btn = e.target.closest('.tab-btn');
+    if (!btn) return;
+    progTabs.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const cat = btn.dataset.cat;
+    cards.forEach(c => {
+      c.classList.toggle('hidden', cat !== 'all' && c.dataset.cat !== cat);
+    });
+  });
+
+  // Timetable data
+  const scheduleData = {
+    mon: [
+      { time: '13:30', name: '시니어 테라피월', meta: '50분 · 그룹' },
+      { time: '18:40', name: '테라피월', meta: '60분 · 그룹' },
+      { time: '20:30', name: '재활집중반', meta: '90분 · 현재 마감' }
+    ],
+    tue: [
+      { time: '10:00', name: '테라피월', meta: '50분 · 그룹' },
+      { time: '13:30', name: '재활집중반', meta: '90분 · 잔여 2자리' },
+      { time: '17:30', name: '1:1 개인레슨 고정 할인 슬롯', meta: '화·금 17:30 픽스 시 15% 할인' },
+      { time: '18:40', name: '목&어깨 테라피월', meta: '60분 · 그룹' },
+      { time: '19:50', name: '힙힌지 테라피월', meta: '60분 · 그룹' }
+    ],
+    wed: [
+      { time: '15:30', name: '안전한 후굴 집중수련반 (1/6 개강)', meta: '90분 · 김희연 선생님 · 정원 6명' },
+      { time: '휴무', name: '일반 그룹레슨 정기휴무', meta: '집중수련반만 운영' }
+    ],
+    thu: [
+      { time: '10:00', name: '테라피월', meta: '50분 · 그룹' },
+      { time: '13:30', name: '시니어 테라피월', meta: '50분 · 그룹' },
+      { time: '18:40', name: '테라피월', meta: '60분 · 그룹' },
+      { time: '19:50', name: '릴렉스 테라피월', meta: '60분 · 그룹' }
+    ],
+    fri: [
+      { time: '17:30', name: '1:1 개인레슨 고정 할인 슬롯', meta: '화·금 17:30 픽스 시 15% 할인' },
+      { time: '18:40', name: '근력 테라피월', meta: '60분 · 그룹' },
+      { time: '19:50', name: '골반 테라피월', meta: '60분 · 그룹' }
+    ],
+    sat: [
+      { time: '11:00', name: '테라피월', meta: '60분 · 그룹' },
+      { time: '13:30', name: '강사 자격과정', meta: '교육관 과정' }
+    ]
+  };
+
+  const schedBox = document.getElementById('schedBox');
+  const dayPills = document.getElementById('dayPills');
+
+  function renderDay(day) {
+    const items = scheduleData[day] || [];
+    schedBox.innerHTML = items.map(item => `
+      <div class="sched-row">
+        <div class="sched-time">${item.time}</div>
+        <div class="sched-name">${item.name}</div>
+        <div class="sched-meta">${item.meta}</div>
+      </div>
+    `).join('');
+  }
+
+  dayPills.addEventListener('click', (e) => {
+    const btn = e.target.closest('.day-pill');
+    if (!btn) return;
+    dayPills.querySelectorAll('.day-pill').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    renderDay(btn.dataset.day);
+  });
+
+  renderDay('mon');
+</script>
+</body>
+</html>
